@@ -1,12 +1,12 @@
 # SceneGraph WMs
 
-**Evaluating Knowledge Use in Video World Models through Counterfactual Fact Edits**
+**Evaluating How Graph-Based Video World Models Use External Knowledge About Object Properties**
 
 [Interactive website ↗](https://scenegraph-wms.github.io/fact-edits/) · [Research repository](https://github.com/SceneGraph-WMs/fact-edits) · [Evaluation guide](https://github.com/SceneGraph-WMs/fact-edits/blob/main/METHODS.md) · [Reported results](https://github.com/SceneGraph-WMs/fact-edits/blob/main/docs/results.json)
 
 [![Two forecasts for the same material under revised mass assertions](https://scenegraph-wms.github.io/fact-edits/overview.svg)](https://scenegraph-wms.github.io/fact-edits/#experiment)
 
-Does a model follow a revised fact when the object, video history and action stay fixed? We study this question with paired tabletop simulations and examine the contribution of external descriptions on Action Genome and Physics 101.
+We study how video world models use external knowledge about object properties to predict physical interactions. In simulation, we test how models respond to revised or missing facts and whether they can infer mass from motion. On Action Genome and Physics 101, we measure how much semantic relations and material descriptions add to visual forecasts.
 
 | Explore | What you can do |
 |:--|:--|
